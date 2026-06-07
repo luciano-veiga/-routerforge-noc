@@ -24,7 +24,7 @@ Você preenche o formulário. A ferramenta entrega o script. Você cola no termi
 ## Demo ao vivo
 
 > Acesse diretamente pelo navegador, sem instalar nada:
-> **[https://luciano-veiga.github.io/routerforge-noc/](https://luciano-veiga.github.io/routerforge-noc/)**
+> **[https://luciano-veiga.github.io/routerforge-noc/](https://luciano-veiga.github.io/-routerforge-noc/)**
 
 ---
 
