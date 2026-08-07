@@ -1,15 +1,8 @@
-<div align="center">
-
 # ⚡ RouterForge NOC
 
 ### Gerador de Configuração MikroTik com Failover Automático
 
-[![Live Demo](https://img.shields.io/badge/DEMO-Acessar%20Agora-00e676?style=for-the-badge&logo=github)](https://luciano-veiga.github.io/routerforge-noc/)
-[![Free](https://img.shields.io/badge/USO-100%25%20Gratuito-00b8d9?style=for-the-badge)](https://luciano-veiga.github.io/routerforge-noc/)
-[![RouterOS](https://img.shields.io/badge/RouterOS-v7%20Ready-ff6d00?style=for-the-badge)](https://luciano-veiga.github.io/routerforge-noc/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-lucianoveiga--ti-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lucianoveiga-ti)
-
-</div>
+[![Live Demo](https://img.shields.io/badge/DEMO-Acessar%20Agora-00e676?style=for-the-badge&logo=github)](https://luciano-veiga.github.io/mikrotik-failover-generator/) [![Free](https://img.shields.io/badge/USO-100%25%20Gratuito-00b8d9?style=for-the-badge)](https://luciano-veiga.github.io/mikrotik-failover-generator/) [![RouterOS](https://img.shields.io/badge/RouterOS-v7%20Ready-ff6d00?style=for-the-badge)](https://luciano-veiga.github.io/mikrotik-failover-generator/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucianoveiga--ti-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lucianoveiga-ti)
 
 ---
 
@@ -23,8 +16,9 @@ Você preenche o formulário. A ferramenta entrega o script. Você cola no termi
 
 ## Demo ao vivo
 
-> Acesse diretamente pelo navegador, sem instalar nada:
-> **[https://luciano-veiga.github.io/routerforge-noc/](https://luciano-veiga.github.io/-routerforge-noc/)**
+> Acesse diretamente pelo navegador, sem instalar nada: **[https://luciano-veiga.github.io/mikrotik-failover-generator/](https://luciano-veiga.github.io/mikrotik-failover-generator/)**
+
+---
 
 ---
 
