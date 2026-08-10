@@ -136,4 +136,4 @@ Desenvolvido por **Luciano Veiga**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucianoveiga--ti-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/lucianoveiga-ti) [![GitHub](https://img.shields.io/badge/GitHub-luciano--veiga-333?style=flat-square&logo=github)](https://github.com/luciano-veiga)
 
-*Network Infrastructure & Cloud Manager — 20+ anos em redes, ISP e AWS*
+*Network Infrastructure & Cloud Manager 20+ anos em redes, ISP e AWS*
